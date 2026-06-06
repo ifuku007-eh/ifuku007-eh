@@ -1,16 +1,77 @@
-## Hi there 👋
+# Hi, I'm Mhd Nur Ifaturachman 👋
 
-<!--
-**ifuku007-eh/ifuku007-eh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Aspiring Full Stack Developer
 
-Here are some ideas to get you started:
+I'm a Full Stack Developer enthusiast from Indonesia who enjoys building modern web applications using React, Next.js, TypeScript, Golang, and PostgreSQL.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Featured Projects
+
+### GoShock
+Full Stack URL Shortener Platform
+
+🔗 Demo:
+https://goshock.vercel.app/
+
+💻 Repository:
+https://github.com/ifuku007-eh/goshock
+
+---
+
+### Taskify
+Project Management & Kanban Board Application
+
+🔗 Demo:
+https://taskify-task-seven.vercel.app
+
+💻 Repository:
+https://github.com/ifuku007-eh/app-tasklify
+
+---
+
+### Ifuku Store
+Digital Product E-Commerce Platform
+
+🔗 Demo:
+https://quick-shop-mlbb.vercel.app/
+
+💻 Repository:
+https://github.com/ifuku007-eh/ifuku-store
+
+---
+
+### 🛠 Tech Stack
+
+Frontend:
+- React
+- Next.js
+- TypeScript
+- Tailwind CSS
+
+Backend:
+- Node.js
+- Express.js
+- Golang
+
+Database:
+- PostgreSQL
+- Prisma
+- Supabase
+
+Tools:
+- Git
+- GitHub
+- Vercel
+- Postman
+
+---
+
+### 📫 Contact
+
+Email:
+ifaturachman7@gmail.com
+
+LinkedIn:
+https://www.linkedin.com/in/mhd-nur-ifaturachman/
+
+Portfolio:
+https://mhd-nur-ifaturachman.vercel.app/
